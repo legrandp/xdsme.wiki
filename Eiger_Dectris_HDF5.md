@@ -16,7 +16,7 @@ In csh:
 ```csh
 setenv ALBULA_PYTHON_PATH "/software/albula/3.2/python"
 ```
-You can then check that this support works with using the :
+You can then check that this support works with using the following commands:
 
 ```bash
 xio_info eiger_data/0.1dpf_8dps/0.1dpf_8dps_0.1trans_1_master.h5
