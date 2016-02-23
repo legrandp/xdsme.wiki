@@ -7,12 +7,12 @@ Once installed, **XDSME** will need need to know the path of the python library 
 
 In bash:
 
-bash```
+```bash
 export ALBULA_PYTHON_PATH="/software/albula/3.2/python"
 ```
 
 In csh:
 
-csh```
+```csh
 setenv ALBULA_PYTHON_PATH "/software/albula/3.2/python"
 ```
