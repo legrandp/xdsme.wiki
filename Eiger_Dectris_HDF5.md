@@ -1,7 +1,7 @@
 
 ## Support for the Eiger Dectris HDF5 file format
 
-For this support depends on the installation of the [ALBULA](https://www.dectris.com/Albula_Overview.html) software from Dectris.
+For now, this support depends on the installation of the [ALBULA](https://www.dectris.com/Albula_Overview.html) software from Dectris.
 
 Once installed, **XDSME** will need need to know the path of the python library contained in ALBULA. You will have to define this PATH with an environment variable named ALBULA_PYTHON_PATH. For example:
 
