@@ -1,5 +1,5 @@
 
-## Support for the Eiger Dectris HDF5 file format
+## Support for the Dectris Eiger HDF5 file format
 
 For now, this support depends on the installation of the [ALBULA](https://www.dectris.com/Albula_Overview.html) software from Dectris.
 
