@@ -3,7 +3,7 @@
 
 For this support depends on the installation of the [ALBULA](https://www.dectris.com/Albula_Overview.html) software from Dectris.
 
-Once installed, **XDSME** will need need to know the path of the python library contained in Albula. You will have to define this PATH with an environment variable named: ALBULA_PYTHON_PATH. For exemple:
+Once installed, **XDSME** will need need to know the path of the python library contained in ALBULA. You will have to define this PATH with an environment variable named ALBULA_PYTHON_PATH. For example:
 
 In bash:
 
@@ -15,4 +15,11 @@ In csh:
 
 ```csh
 setenv ALBULA_PYTHON_PATH "/software/albula/3.2/python"
+```
+You can then check that this support work with using the :
+
+```bash
+xio_info eiger_data/0.1dpf_8dps/0.1dpf_8dps_0.1trans_1_master.h5
+xio_info -xds eiger_data/0.1dpf_8dps/0.1dpf_8dps_0.1trans_1_master.h5
+xdsme eiger_data/0.1dpf_8dps/0.1dpf_8dps_0.1trans_1_master.h5
 ```
