@@ -1,20 +1,21 @@
 
 ## Support for the Dectris Eiger HDF5 file format
 
-For now, this support depends on the installation of the [ALBULA](https://www.dectris.com/Albula_Overview.html) software from Dectris.
+XDSME now support the reading of HDF5 master file by using the [pyfive module](https://github.com/jjhelmus/pyfive). This removes the previous dependency on [ALBULA](https://www.dectris.com/Albula_Overview.html) software from Dectris.
 
-Once installed, **XDSME** will need need to know the path of the python library contained in ALBULA. You will have to define this PATH with an environment variable named ALBULA_PYTHON_PATH. For example:
+In order to efficiently process HDF5 files, you can install the XDS Neggia plugin from Dectris. Binaries of this plugin can be directly downloaded from the [Dectris website](https://www.dectris.com/neggia.html) after registration. You can also download the sources from the [Neggia github repository](https://github.com/dectris/neggia) and compile it yourself.
+Once installed, **XDSME** will need need to know the path of the plugin installation to define the XDS *LIB* keyword. This path can be defined with an environment variable named XDS_LIB_HDF5DEC. For example:
 
 In bash:
 
 ```bash
-export ALBULA_PYTHON_PATH="/software/albula/3.2/python"
+export XDS_LIB_HDF5DEC="/home/users/progs/XDS/LIB/dectris-neggia.so"
 ```
 
 In csh:
 
 ```csh
-setenv ALBULA_PYTHON_PATH "/software/albula/3.2/python"
+setenv  XDS_LIB_HDF5DEC "/home/users/progs/XDS/LIB/dectris-neggia.so"
 ```
 You can then check that this support works with using the following commands:
 
