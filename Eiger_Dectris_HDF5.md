@@ -4,6 +4,11 @@
 From release [v0.6.2 XDSME](https://github.com/legrandp/xdsme/releases) now support the reading of HDF5 master file by using the [pyfive module](https://github.com/jjhelmus/pyfive). This removes the previous dependency on [ALBULA](https://www.dectris.com/Albula_Overview.html) software from Dectris.
 
 In order to efficiently process HDF5 files, you can install the XDS Neggia plugin from Dectris. Binaries of this plugin can be directly downloaded from the [Dectris website](https://www.dectris.com/neggia.html) after registration. You can also download the sources from the [Neggia github repository](https://github.com/dectris/neggia) and compile it yourself.
+Or, you can download libraries compiled for Linux and OSX by [Martin Savko](https://github.com/MartinSavko) from here:
+
+- [neggia_plugin_linux](http://bit.ly/neggia_plugin_linux)
+- [neggia_plugin_osx](http://bit.ly/neggia_plugin_osx)
+
 Once installed, **XDSME** will need need to know the path of the plugin installation to define the [XDS LIB](http://xds.mpimf-heidelberg.mpg.de/html_doc/xds_parameters.html#LIB=) keyword. This path can be defined with an environment variable named XDS_LIB_HDF5DEC. For example:
 
 In bash:
